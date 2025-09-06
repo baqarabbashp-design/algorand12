@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Algo Lab - Web Edition</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="header">
+    <div class="company">BaqarAlgo</div>
+    <h1>ALGO LAB</h1>
+    <p class="subtitle">Professional Algorand Development Laboratory</p>
+    <hr class="gold-line">
+  </div>
+
+  <div class="control-panel">
+    <h2>CONTROL PANEL</h2>
+    <div class="buttons">
+      <a href="{{ url_for('create_account') }}">🔑 Create Account</a>
+      <a href="{{ url_for('copy_address') }}">📋 Copy Address</a>
+      <a href="{{ url_for('copy_mnemonic') }}">🔐 Copy Mnemonic</a>
+    </div>
+    <div class="buttons">
+      <a href="{{ url_for('faucet') }}">💧 Open Faucet</a>
+      <a href="{{ url_for('balance') }}">💰 Check Balance</a>
+      <a href="{{ url_for('create_asa') }}">🪙 Create ASA</a>
+    </div>
+  </div>
+
+  <div class="log-panel">
+    <h2>TRANSACTION LOG</h2>
+    <div class="log-box">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for category, message in messages %}
+            <p class="log {{ category }}">{{ message }}</p>
+          {% endfor %}
+        {% else %}
+          <pre>
+═══════════════════════════════════════════════════════════════════════════════
+🧪 WELCOME TO ALGO LAB - PROFESSIONAL EDITION 🧪
+═══════════════════════════════════════════════════════════════════════════════
+
+This professional laboratory provides comprehensive Algorand testnet functionality:
+• Secure account generation with industry-standard encryption  
+• Seamless faucet integration for test ALGO acquisition  
+• Real-time balance monitoring and transaction tracking  
+• Professional ASA (Algorand Standard Asset) creation tools  
+
+🔐 Security Notice: All operations are performed on Algorand Testnet  
+💡 Pro Tip: Create your account first, then use the faucet to get test ALGOs  
+
+═══════════════════════════════════════════════════════════════════════════════
+          </pre>
+        {% endif %}
+      {% endwith %}
+    </div>
+  </div>
+</body>
+</html>

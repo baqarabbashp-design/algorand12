@@ -1,0 +1,10 @@
+# FAQ – Algo Lab
+
+### Q1: Which network does this use?
+This uses the **Algorand TestNet**, not the MainNet.
+
+### Q2: Can I use my account on MainNet?
+No, TestNet accounts are different. Use only for testing.
+
+### Q3: How do I get ALGOs?
+Use the **TestNet Faucet** to get free ALGOs for testing.

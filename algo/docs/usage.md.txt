@@ -1,0 +1,18 @@
+# Algo Lab – Usage Guide
+
+## 1. Create Account
+Click **Create Account** to generate a new Algorand testnet account.  
+You will receive an **Address** and **Mnemonic** (keep it safe).
+
+## 2. Copy Details
+- **Copy Address** → Copies your account address.  
+- **Copy Mnemonic** → Copies your secret recovery phrase.
+
+## 3. Get Test ALGOs
+Click **Open Faucet** → Visit Algorand TestNet Dispenser to claim free ALGOs.
+
+## 4. Check Balance
+Click **Check Balance** → Shows your current ALGO balance.
+
+## 5. Create ASA
+Click **Create ASA** → Placeholder (will support Algorand Standard Assets soon).
